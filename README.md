@@ -1,8 +1,8 @@
 # PCIe Gen1 x1 三端口交换机软核（XC7A35T / Verilog）
 
-> 版本：工作区最新 RTL（含 2026-12-29 改动）· vibecoding 设计 · 公开仓库
+> 版本：工作区最新 RTL（含 2026-12-29 改动）· 公开仓库
 >
-> vibecoding 设计的 PCIe Gen1 (2.5 GT/s) x1 三端口交换机软核：1 个上行 GT 端口 +
+> PCIe Gen1 (2.5 GT/s) x1 三端口交换机软核：1 个上行 GT 端口 +
 > 2 个下行 PIPE 端口 + 可选 2 个片内 Gen1 EP，目标器件 Xilinx Artix-7 XC7A35T-FGG484-2。
 > 不使用 Xilinx PCIe 硬核，MAC / DLL / TL 均为 Verilog RTL。
 
@@ -156,7 +156,7 @@ $env:SW_TOP='switch_top'; $env:PCIE_WORK="$PWD\design_switch\proj\work_demo"
 
 - `design_g1/src/phy/pipe_wrapper.v` 为 Xilinx Vivado 生成的 PIPE wrapper，受 Vivado 2019.1 EULA 约束；
 - `design_g1/src/phy/pipe_clock.v` 头部保留 CERN-OHL-P 许可与原作者版权（regymm，参考 usdr-fpga）；
-- 其余为本项目 vibecoding 设计代码；项目整体许可证待项目所有者确定。
+- 其余为本项目源代码；项目整体许可证待项目所有者确定。
 
 ## 7. 文档索引
 

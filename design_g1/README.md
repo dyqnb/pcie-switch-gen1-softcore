@@ -1,6 +1,6 @@
 # design_g1 — PCIe Gen1 x1 软核 Endpoint（v1.1 开发中）
 
-vibecoding 设计的 **Gen1 (2.5 GT/s) x1** PCIe Endpoint 软核，16-bit PIPE @125MHz，目标器件
+**Gen1 (2.5 GT/s) x1** PCIe Endpoint 软核，16-bit PIPE @125MHz，目标器件
 XC7A35T-FGG484。v1.0 已归档并可上板枚举；本目录是 **v1.1** 的开发工作区。
 
 > 注：本文件是 `design_g1` 工作区 README 的发布副本说明；本仓库仅包含 `src/` 与 switch 相关回归
