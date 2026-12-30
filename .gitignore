@@ -1,0 +1,23 @@
+# Vivado / XSim / build outputs
+work*/
+work_*/
+*.jou
+*.log
+*.pb
+*.wdb
+*.vcd
+*.dcp
+*.bit
+*.ltx
+*.rpt
+.Xil/
+xsim.dir/
+**/tmp/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS / editor
+Thumbs.db
+.DS_Store
