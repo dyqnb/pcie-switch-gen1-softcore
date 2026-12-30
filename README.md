@@ -1,6 +1,6 @@
 # PCIe Gen1 x1 三端口交换机软核（XC7A35T / Verilog）
 
-> 版本：工作区最新 RTL（含 2026-12-29 改动）· vibecoding 设计 · 私有仓库
+> 版本：工作区最新 RTL（含 2026-12-29 改动）· vibecoding 设计 · 公开仓库
 >
 > vibecoding 设计的 PCIe Gen1 (2.5 GT/s) x1 三端口交换机软核：1 个上行 GT 端口 +
 > 2 个下行 PIPE 端口 + 可选 2 个片内 Gen1 EP，目标器件 Xilinx Artix-7 XC7A35T-FGG484-2。
